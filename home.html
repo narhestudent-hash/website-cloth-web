@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Shop —GlamWear </title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="app.js"></script>
+    </head>
+    <body>
+        <header class="site-header"><a class="logo" href="home.html">Glam<span>Wear</span></a>
+            <nav><a href="#shop">Shop</a><a href="#categories">Categories</a></nav>
+            <div class="header-actions"><span id="userGreeting" class="muted"></span>
+                <a class="cart-link" href="cart.html">Cart <b id="cartCount">0</b></a>
+                <button class="inline-link" id="logoutBtn">Logout</button></div></header>
+                <main>
+                    <section class="shop-hero">
+                        <div>
+                            <p class="eyebrow">THE LATEST EDIT</p>
+                            <h1>Make room for<br><em>something new.</em></h1>
+                            <p>Pieces to live in. Styles to stand out.</p>
+                            <a class="btn btn-dark" href="#shop">Shop the drop ↘</a>
+                        </div>
+                        <div class="shop-hero-image"></div>
+                    </section>
+                    <section id="categories" class="section compact">
+                        <div class="section-head"><div><p class="eyebrow">SHOP BY STYLE</p>
+                            <h2>Find your category.</h2>
+                        </div>
+                    </div>
+                    <div class="chips">
+                        <button class="chip active" data-category="All">All products</button>
+                        <button class="chip" data-category="Men's Wear">Men's Wear</button>
+                        <button class="chip" data-category="Women's Wear">Women's Wear</button>
+                        <button class="chip" data-category="Kids Wear">Kids Wear</button>
+                        <button class="chip" data-category="Shoes">Shoes</button>
+                        <button class="chip" data-category="Bags">Bags</button>
+                    </div>
+                </section>
+                <section id="shop" class="section compact">
+                    <div class="section-head shop-heading">
+                        <div><p class="eyebrow">THE GlamWear EDIT</p>
+                            <h2>Shop the collection.</h2>
+                        </div>
+                        <input id="searchInput" class="search" type="search" placeholder="Search clothes, styles...">
+                    </div>
+                    <div id="productGrid" class="product-grid"></div>
+                </section>
+            </main>
+            <footer>
+                <a class="logo" href="home.html">Glam<span>Wear</span></a>
+                <p>© 2026 GlamWear Store.</p>
+            </footer>
+</body>
+</html>

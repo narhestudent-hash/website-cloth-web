@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Checkout — Glamwear</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="app.js"></script>
+    </head>
+    <body>
+        <header class="site-header"><a class="logo" href="home.html">GlamWear<span>.</span></a>
+            <a href="cart.html" class="text-link">← Back to bag</a>
+        </header>
+        <main class="section checkout-wrap">
+            <div>
+                <p class="eyebrow">ALMOST YOURS</p>
+                <h1 class="page-title">Checkout.</h1>
+                <form id="checkoutForm" class="checkout-form">
+                    <label>Full name<input required placeholder="Name for delivery"></label>
+                    <label>Email<input type="email" required placeholder="you@example.com"></label>
+                    <label>Phone number<input type="tel" required placeholder="10-digit mobile number"></label>
+                    <label>Delivery address<textarea required rows="3" placeholder="House no., street, city, PIN code"></textarea></label>
+                    <label>Payment method<select>
+                        <option>Cash on delivery (demo)</option>
+                        <option>UPI (demo only)</option></select></label>
+                        <button class="btn btn-dark full">Place demo order</button></form>
+                        <p id="orderMessage" class="form-message"></p>
+                    </div>
+                    <aside id="checkoutSummary" class="summary-card"></aside>
+                </main>
+                <footer>
+                    <a class="logo" href="home.html">Glam<span>Wear</span></a>
+                    <p>© 2026 GlamWear Store.</p>
+                </footer>
+            </body>
+            </html>

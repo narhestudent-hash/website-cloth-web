@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Login — GlamWear</title>
+        <link rel="stylesheet" href="style.css">
+        <script defer src="app.js"></script>
+    </head>
+    <body class="auth-body">
+        <a class="logo auth-logo" href="index.html">Glam<span>Wear</span></a>
+        <main class="auth-wrap">
+            <div class="auth-visual">
+                <p class="eyebrow">YOUR STYLE JOURNEY</p>
+                <h1>Find your<br><em>everyday</em> look.</h1>
+                <p>Fresh fits, thoughtful details, and pieces you'll reach for again and again.</p>
+            </div>
+            <section class="auth-card">
+                <p class="eyebrow">WELCOME TO GlamWear</p>
+                <h2 id="authTitle">Sign in</h2>
+                <p class="muted" id="authSub">Good to have you back.</p>
+                <form id="authForm">
+                    <label id="nameLabel" class="hidden">Full name<input id="name" type="text" placeholder="Your name"></label>
+                    <label>Email address<input id="email" type="email" placeholder="you@example.com" required></label>
+                    <label>Password<input id="password" type="password" placeholder="At least 6 characters" minlength="6" required></label>
+                    <button class="btn btn-dark full" type="submit" id="authSubmit">Login</button>
+                    <p class="form-message" id="authMessage"></p>
+                </form>
+                <p class="switch-auth">
+                    <span id="switchText">New to GlamWear?</span>
+                    <button id="switchMode" class="inline-link" type="button">Create an account</button>
+                </p>
+                <a class="back-link" href="index.html">← Back to store</a>
+            </section>
+        </main>
+    </body>
+</html>x
